@@ -1,12 +1,14 @@
 package com.example.ecommerce.Service;
 
+import com.example.ecommerce.dto.ProductRequest;
+import com.example.ecommerce.dto.ProductResponse;
 import com.example.ecommerce.entity.Product;
 
 import java.util.List;
 
 public interface ProductService {
 
-    Product createProduct(Product product);
+    ProductResponse createProduct(ProductRequest request);
 
     List<Product> getAllProducts();
 
